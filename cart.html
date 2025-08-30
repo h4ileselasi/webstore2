@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart - Hats & Caps</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">🧢 Hats&Caps</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#shop">Products</a></li>
+          <li>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart">
+      <a class="back-link" href="index.html#shop"> ← Continue Shopping </a>
+
+      <h2>Your Cart</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <p id="cart-total">Total: GHS 0</p>
+
+      <!-- Checkout Form -->
+      <h3>Checkout</h3>
+      <form id="checkout-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="text" id="phone" placeholder="Phone Number" required />
+        <textarea
+          id="address"
+          placeholder="Delivery Address"
+          required></textarea>
+        <button type="submit">Confirm Order via WhatsApp</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Hats & Caps Shop</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Load cart on page load
+      document.addEventListener("DOMContentLoaded", renderCart);
+    </script>
+  </body>
+</html>

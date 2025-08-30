@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for sale</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <!-- Logo becomes Home link -->
+        <a href="index.html" class="logo">🧢website for sale</a>
+
+        <!-- Cart always visible -->
+        <div class="nav-cart">
+          <a href="cart.html">🛒 (<span id="cart-count">0</span>)</a>
+        </div>
+
+        <!-- Hamburger menu -->
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <!-- Nav Links (hidden on mobile, shown when hamburger is clicked) -->
+        <ul class="nav-links" id="nav-links">
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <h1>Trendy Hats & Caps</h1>
+      <p>Stay stylish with our latest collection</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <section class="image-marquee">
+      <div class="marquee-track">
+        <!-- First set -->
+        <div class="marquee-group">
+          <img src="images/hat1.jpeg" alt="Hat 1" />
+          <img src="images/hat2.jpeg" alt="Hat 2" />
+          <img src="images/hat3.jpeg" alt="Hat 3" />
+          <img src="images/hat4.jpeg" alt="Hat 4" />
+          <img src="images/hat5.jpeg" alt="Hat 5" />
+          <img src="images/hat6.jpeg" alt="Hat 6" />
+          <img src="images/hat7.jpeg" alt="Hat 7" />
+          <img src="images/hat8.jpeg" alt="Hat 8" />
+          <img src="images/hat9.jpeg" alt="Hat 9" />
+        </div>
+
+        <!-- Duplicate set for smooth infinite loop -->
+        <div class="marquee-group">
+          <img src="images/hat1.jpeg" alt="Hat 1" />
+          <img src="images/hat2.jpeg" alt="Hat 2" />
+          <img src="images/hat3.jpeg" alt="Hat 3" />
+          <img src="images/hat4.jpeg" alt="Hat 4" />
+          <img src="images/hat5.jpeg" alt="Hat 5" />
+          <img src="images/hat6.jpeg" alt="Hat 6" />
+          <img src="images/hat7.jpeg" alt="Hat 7" />
+          <img src="images/hat8.jpeg" alt="Hat 8" />
+          <img src="images/hat9.jpeg" alt="Hat 9" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="shop">
+      <h2>Our Products</h2>
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="product">
+          <img src="images/cap 1.jpeg" alt="Black Cap" />
+          <h3>Black Cap</h3>
+          <p>GHS 50</p>
+          <button onclick="addToCart('Black Cap', 50, 'images/cap 1.jpeg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product">
+          <img src="images/cap 2.jpeg" alt="Orange Hat" />
+          <h3>Orange Hat</h3>
+          <p>GHS 70</p>
+          <button onclick="addToCart('Orange Hat', 70, 'images/cap 2.jpeg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product">
+          <img src="images/cap 3.jpeg" alt="White Cap" />
+          <h3>White Cap</h3>
+          <p>GHS 60</p>
+          <button onclick="addToCart('White Cap', 60, 'images/cap 3.jpeg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product">
+          <img src="images/cap 4.jpeg" alt="Blue Cap" />
+          <h3>Blue Cap</h3>
+          <p>GHS 65</p>
+          <button onclick="addToCart('Blue Cap', 65, 'images/cap 4.jpeg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product">
+          <img src="images/cap 5.jpeg" alt="Brown Cap" />
+          <h3>Brown Cap</h3>
+          <p>GHS 55</p>
+          <button onclick="addToCart('Brown Cap', 55, 'images/cap 5.jpeg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product">
+          <img src="images/cap 6.jpeg" alt="Green Cap" />
+          <h3>Green Cap</h3>
+          <p>GHS 75</p>
+          <button onclick="addToCart('Green Cap', 75, 'images/cap 6.jpeg')">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer id="contact">
+      <p>Contact us: +233 054 882 9295</p>
+
+      <div class="social-links">
+        <a
+          href="https://wa.me/233548829295"
+          target="_blank"
+          aria-label="WhatsApp">
+          <i data-lucide="message-circle"></i>
+        </a>
+        <a
+          href="https://instagram.com/yourusername"
+          target="_blank"
+          aria-label="Instagram">
+          <i data-lucide="instagram"></i>
+        </a>
+      </div>
+
+      <p>&copy; 2025 Website for Sale Shop</p>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

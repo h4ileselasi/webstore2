@@ -1,0 +1,78 @@
+---
+
+## | Navbar: [Logo] [Home] [Products] [Cart] [Contact] |
+
+| Hero Section |
+| [Big Image or Banner] |
+| [Headline: "Trendy Hats & Caps"] |
+| [Shop Now Button -> Products Section] |
+
+---
+
+| Featured Products (3-6 items in a row/grid) |
+| [Image] [Name] [Price] [Add to Cart] |
+| [Image] [Name] [Price] [Add to Cart] |
+| [Image] [Name] [Price] [Add to Cart] |
+
+---
+
+## | Footer: Contact info, Social links |
+
+---
+
+| Product Grid (all products) |
+| [Image] [Name] [Price] [View/Add to Cart] |
+| [Image] [Name] [Price] [View/Add to Cart] |
+| [Image] [Name] [Price] [View/Add to Cart] |
+
+---
+
+---
+
+## | Navbar |
+
+| [Large Product Image] |
+| [Product Name] |
+| [Price] |
+| [Description text] |
+| [Add to Cart Button] |
+
+---
+
+## | Footer |
+
+---
+
+## | Navbar |
+
+| Cart Items Table: |
+| Product | Qty [ + / - ] | Price | Remove Btn |
+
+---
+
+| Total: GHS XXX |
+| [Checkout Button] |
+
+---
+
+## | Footer |
+
+---
+
+| Checkout Form |
+| [Name: __________ ] |
+| [Phone: __________ ] |
+| [Address: __________ ] |
+
+---
+
+| Cart Summary (auto-generated from cart) |
+| - Cap A x2 = GHS 100 |
+| - Hat B x1 = GHS 70 |
+| Total = GHS 170 |
+
+---
+
+## | [Confirm Order Button] → Opens WhatsApp link |
+
+good
